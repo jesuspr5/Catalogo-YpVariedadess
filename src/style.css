@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  /* Definimos tus colores personalizados aquí mismo */
+  --color-menta: #bcf4d4;
+  --color-menta-dark: #a3e4c0;
+}
+
+:root {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  /* Usamos slate-50 para que no sea un gris tan muerto, sino más limpio */
+  @apply bg-slate-50 text-slate-900; 
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; 
+}
+
+/* Scrollbar sutil */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-emerald-200 rounded-full;
+}
